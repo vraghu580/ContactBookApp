@@ -1,0 +1,15 @@
+C:\Users\vragh\ContactBookApp\bin\Debug\net10.0\ContactBookApp.exe
+C:\Users\vragh\ContactBookApp\bin\Debug\net10.0\ContactBookApp.deps.json
+C:\Users\vragh\ContactBookApp\bin\Debug\net10.0\ContactBookApp.runtimeconfig.json
+C:\Users\vragh\ContactBookApp\bin\Debug\net10.0\ContactBookApp.dll
+C:\Users\vragh\ContactBookApp\bin\Debug\net10.0\ContactBookApp.pdb
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.AssemblyInfoInputs.cache
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.AssemblyInfo.cs
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.csproj.CoreCompileInputs.cache
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.sourcelink.json
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.dll
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\refint\ContactBookApp.dll
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.pdb
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ContactBookApp.genruntimeconfig.cache
+C:\Users\vragh\ContactBookApp\obj\Debug\net10.0\ref\ContactBookApp.dll
